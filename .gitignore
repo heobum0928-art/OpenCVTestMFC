@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Build Folders
+Debug/
+Release/
+x64/
+x86/
+
+# Compiled files
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.idb
+
+# Logs
+*.log
+*.tlog
+
+# User files
+*.user
+*.suo
+
+# OpenCV dll if copied
+opencv_world*.dll
